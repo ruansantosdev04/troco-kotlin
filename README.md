@@ -1,7 +1,7 @@
-<img width="1524" height="2084" alt="2-validacao" src="https://github.com/user-attachments/assets/405bc594-e846-4dd4-96f2-86395b164369" />
-<img width="1524" height="2038" alt="1-operacoes" src="https://github.com/user-attachments/assets/bbb979a5-a8c1-42e7-a26f-0d48f0527937" />
 <img width="3200" height="1800" alt="capa (7)" src="https://github.com/user-attachments/assets/5adb8eaf-a5a8-4dd1-9884-a2b6144049d8" />
 <img width="3200" height="1800" alt="fluxo" src="https://github.com/user-attachments/assets/4ed53815-554d-483d-8a44-a9e491559351" />
+<img width="1524" height="2084" alt="2-validacao" src="https://github.com/user-attachments/assets/405bc594-e846-4dd4-96f2-86395b164369" />
+<img width="1524" height="2038" alt="1-operacoes" src="https://github.com/user-attachments/assets/bbb979a5-a8c1-42e7-a26f-0d48f0527937" />
 
 ```markdown
 # Troco 💰
