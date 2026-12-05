@@ -1,14 +1,8 @@
-<img width="3200" height="1800" alt="capa (7)" src="https://github.com/user-attachments/assets/5adb8eaf-a5a8-4dd1-9884-a2b6144049d8" />
-<img width="3200" height="1800" alt="fluxo" src="https://github.com/user-attachments/assets/4ed53815-554d-483d-8a44-a9e491559351" />
-<img width="1524" height="2084" alt="2-validacao" src="https://github.com/user-attachments/assets/405bc594-e846-4dd4-96f2-86395b164369" />
-<img width="1524" height="2038" alt="1-operacoes" src="https://github.com/user-attachments/assets/bbb979a5-a8c1-42e7-a26f-0d48f0527937" />
-
-```markdown
 # Troco 💰
 
 Caixa eletrônico simples que roda no terminal, feito em **Kotlin**. O usuário informa o nome e escolhe no menu se quer ver o saldo, fazer um depósito, fazer um saque ou sair.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/5adb8eaf-a5a8-4dd1-9884-a2b6144049d8)
 
 ## ⚙️ Funcionalidades
 
@@ -22,7 +16,7 @@ Caixa eletrônico simples que roda no terminal, feito em **Kotlin**. O usuário 
 - Se o valor digitado não for um número, o programa avisa e pede de novo.
 - Se a opção do menu não estiver entre 1 e 4, aparece uma mensagem de erro e o menu volta.
 
-![Fluxo do programa](./docs/fluxo.png)
+![Fluxo do programa](https://github.com/user-attachments/assets/4ed53815-554d-483d-8a44-a9e491559351)
 
 ## ▶️ Como rodar
 
@@ -31,39 +25,13 @@ Abra o projeto no IntelliJ IDEA e execute a função `main` do arquivo `Main.kt`
 ## 🛠️ Tecnologias
 
 - Kotlin (JVM)
-```
 
----
+## 📸 Telas
 
-**Troco — Caixa eletrônico de terminal em Kotlin**
+<img width="400" alt="1-operacoes" src="https://github.com/user-attachments/assets/bbb979a5-a8c1-42e7-a26f-0d48f0527937" />
+<img width="400" alt="2-validacao" src="https://github.com/user-attachments/assets/405bc594-e846-4dd4-96f2-86395b164369" />
 
-Programa de terminal que simula as operações básicas de uma conta: consultar saldo, depositar, sacar e sair com confirmação. O código é dividido em funções pequenas, uma para cada operação, e um `when` direciona a escolha do menu. A entrada do usuário é lida com `readLine()` e convertida com `toIntOrNull()` e `toFloatOrNull()`, para que um texto inválido gere uma mensagem e uma nova pergunta em vez de derrubar o programa. A saída usa string templates, e o encerramento é feito com `exitProcess(0)`.
-
-**Stack:** Kotlin · JVM
-
----
-
-Mais um passo nos estudos de Kotlin 💰
-
-Fiz um caixa eletrônico que roda no terminal: você informa o nome, vê o saldo, deposita, saca e sai com confirmação.
-
-O que pratiquei:
-✅ Organizar o código em funções, uma para cada operação
-✅ Menu com when
-✅ Leitura segura de dados com readLine(), toIntOrNull() e toFloatOrNull()
-✅ Tratar entrada inválida sem o programa quebrar
-
-Pequeno, mas foi ótimo para entender como as funções conversam entre si.
-
-Código no GitHub: github.com/ruansantosdev04/troco-kotlin
-
-#Kotlin #LogicaDeProgramacao #Estudos #Programacao
-
----
-
-Caixa eletrônico de terminal em Kotlin: saldo, depósito, saque e saída com confirmação, com validação de entrada.
-
----
+## 💬 Sobre o projeto
 
 Esse é um projetinho de estudo em Kotlin que simula um caixa eletrônico no terminal. Quando o programa abre, ele pergunta o seu nome, dá as boas-vindas e mostra um menu com quatro opções: ver o saldo, depositar, sacar ou sair. A conta já começa com R$ 100,50, então dá para testar tudo logo de cara.
 
